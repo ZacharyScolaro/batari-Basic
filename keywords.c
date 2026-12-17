@@ -471,7 +471,7 @@ void keywords(char **cstatement)
 				(statement[0][lastc - 2] == 'h') &&
 				(statement[0][lastc - 1] == 'e') && (statement[0][lastc - 0] == 'n')))
 		return;
-	    sprintf(errorcode, "Error: Unknown keyword -4: %s\n", statement[1]);
+	    sprintf(errorcode, "Error: Unknown keyword: %s\n", statement[1]);
 	    prerror(&errorcode[0]);
 	    exit(1);
 	}
